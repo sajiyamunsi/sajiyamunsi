@@ -23,3 +23,16 @@ My goal is to become a Junior Data Analyst and contribute to data-driven busines
 
 - **LinkedIn:** https://linkedin.com/in/sajiya-munsi-08b104401
 - **GitHub:** https://github.com/sajiyamunsi
+
+- ## My Skills
+
+### Currently Learning & Practicing
+
+- Excel – Data Entry, Formulas, Pivot Tables
+- SQL – Queries, Filtering, Joins
+- Python – Basics, NumPy, Pandas
+- Power BI – Data Cleaning, Visualization, Dashboards
+
+### Career Goal
+
+Aspiring Junior Data Analyst | Open to Remote & Office Opportunities
